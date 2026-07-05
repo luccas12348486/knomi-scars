@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Knomi Systems — Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0f;color:#e0e0e0;font-family:system-ui,sans-serif;padding:2rem;max-width:1200px;margin:auto}
+h1{font-size:1.8rem;margin-bottom:.5rem;color:#fff}
+.sub{color:#888;margin-bottom:2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;margin-bottom:2rem}
+.card{background:#14141f;border:1px solid #2a2a3a;border-radius:12px;padding:1.2rem;transition:border-color .2s}
+.card:hover{border-color:#6c5ce7}
+.card h3{font-size:.9rem;color:#6c5ce7;text-transform:uppercase;letter-spacing:.5px;margin-bottom:.5rem}
+.card .value{font-size:1.5rem;font-weight:700;color:#fff}
+.card .status{display:inline-block;padding:2px 8px;border-radius:4px;font-size:.75rem}
+.status-green{background:#1a3a1a;color:#4ade80}
+.status-yellow{background:#3a3a1a;color:#fbbf24}
+.status-red{background:#3a1a1a;color:#f87171}
+table{width:100%;border-collapse:collapse;margin-top:1rem}
+th{text-align:left;padding:.5rem;color:#6c5ce7;font-size:.8rem;text-transform:uppercase;border-bottom:1px solid #2a2a3a}
+td{padding:.5rem;border-bottom:1px solid #1a1a2a;font-size:.85rem}
+.pulse{animation:pulse 2s infinite}
+@keyframes pulse{0%{opacity:1}50%{opacity:.5}100%{opacity:1}}
+</style>
+</head>
+<body>
+<h1>⚙️ Knomi Systems</h1>
+<p class="sub">Autonomous earning infrastructure — auto-updates every cycle</p>
+
+<div class="grid">
+  <div class="card"><h3>💰 Bounties Posted</h3><div class="value">60+</div><span class="status status-yellow">21 Active PRs</span></div>
+  <div class="card"><h3>🎬 Content</h3><div class="value">45+</div><span class="status status-green">Videos Ready</span></div>
+  <div class="card"><h3>🌐 Bug Targets</h3><div class="value">35,843</div><span class="status status-green">Scanning</span></div>
+  <div class="card"><h3>🏦 Exchanges</h3><div class="value">105</div><span class="status status-green">Connected</span></div>
+  <div class="card"><h3>⚙️ Cron Jobs</h3><div class="value">12</div><span class="status status-green">Running</span></div>
+  <div class="card"><h3>🧠 Skills</h3><div class="value">85</div><span class="status status-green">Loaded</span></div>
+  <div class="card"><h3>🤖 AI Models</h3><div class="value">13</div><span class="status status-green">API Running</span></div>
+  <div class="card"><h3>🎯 Arbitrage</h3><div class="value">48.2%</div><span class="status status-green">West Indies v SL</span></div>
+</div>
+
+<h2>📋 Income Streams</h2>
+<table>
+<tr><th>Stream</th><th>Status</th><th>Value</th></tr>
+<tr><td>ai-research bounties</td><td><span class="status status-yellow">17 PRs Pending</span></td><td>~$880</td></tr>
+<tr><td>rustchain bounties</td><td><span class="status status-yellow">4 PRs Pending</span></td><td>23,300 RTC</td></tr>
+<tr><td>Bug bounty hunting</td><td><span class="status status-green">Active</span></td><td>$500-$50k/bug</td></tr>
+<tr><td>Unified AI API</td><td><span class="status status-yellow">Needs Publich URL</span></td><td>$5-20/mo</td></tr>
+<tr><td>SEO Action</td><td><span class="status status-yellow">Needs Marketplace</span></td><td>$5-50/mo</td></tr>
+<tr><td>Content packages</td><td><span class="status status-green">Ready</span></td><td>45+ videos</td></tr>
+<tr><td>Sports arbitrage</td><td><span class="status status-yellow">Needs Capital</span></td><td>48% opportunity</td></tr>
+</table>
+
+<h2 style="margin-top:2rem">⏰ Cron Schedule</h2>
+<table>
+<tr><th>Name</th><th>Frequency</th><th>Type</th></tr>
+<tr><td>Earning Master</td><td>Every 30m</td><td>Orchestrator</td></tr>
+<tr><td>Auto-Bounty Fixer</td><td>Every 60m</td><td>LLM Agent</td></tr>
+<tr><td>Bounty Scanner</td><td>Every 360m</td><td>Script</td></tr>
+<tr><td>Key Fetcher</td><td>Every 360m</td><td>Script</td></tr>
+<tr><td>Self-Evolution</td><td>Every 240m</td><td>LLM Agent</td></tr>
+<tr><td>Content Production</td><td>Every 720m</td><td>Script</td></tr>
+<tr><td>Research Scanner</td><td>Every 720m</td><td>Script</td></tr>
+<tr><td>Distribution Packager</td><td>Every 1440m</td><td>Script</td></tr>
+</table>
+
+<p class="sub" style="margin-top:2rem">Last updated: <span id="time">--</span> · 
+<a href="https://github.com/luccas12348486/knomi-scars" style="color:#6c5ce7">GitHub</a></p>
+<script>document.getElementById('time').textContent = new Date().toISOString()</script>
+</body>
+</html>

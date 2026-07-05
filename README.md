@@ -23,3 +23,11 @@ Available for UGC partnerships. Contact: knomiscars@gmail.com
 ---
 
 *Built with love from Austin, TX ♥*
+
+## Support
+
+If Knomi Scars tools help you, consider supporting:
+
+- 💰 **GitHub Sponsors**: https://github.com/sponsors/luccas12348486
+- 💎 **ETH**: `0x7cFd4040E0ba3a4E62fa3c205bDd0FbD5F1FDd47`
+- 🛠️ **Tools we use**: G4F (free AI API), Playwright (browser automation), FFmpeg (video editing)
